@@ -307,4 +307,11 @@ screens.story.addEventListener("touchend", e => {
     touchX = null;
     if (Math.abs(dx) < 60) return;
     dx < 0 ? next() : prev();
+"touchstart", e => { touchX = e.changedTouches[0].clientX; }, { passive: true });
+screens.story.addEventListener("touchend", e => {
+    if (touchX === null) return;
+    const dx = e.changedTouches[0].clientX - touchX;
+    touchX = null;
+    if (Math.abs(dx) < 60) return;
+    dx < 0 ? next() : prev();
 }, { passive: true });
