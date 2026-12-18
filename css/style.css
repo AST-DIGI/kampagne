@@ -86,6 +86,18 @@ h1, h2, h3, p { margin: 0; }
     line-height: .94;
     letter-spacing: -.04em;
 }
+.start-logos {
+    display: flex;
+    flex-direction: row-reverse;
+    align-self: center;
+    gap: 12px;
+}
+.start-logo {
+    width: 12rem;
+    height: auto;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
 .lead { font-size: 1.1rem; line-height: 1.4; max-width: 30ch; }
 .start-actions { display: flex; flex-direction: column; gap: 12px; margin-top: 6px; }
 .hint { display: none; font-size: .9rem; opacity: .8; }
@@ -350,4 +362,30 @@ h1, h2, h3, p { margin: 0; }
 
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+.scale-in-center{animation:scale-in-center .5s cubic-bezier(.25,.46,.45,.94) both}
+@-webkit-keyframes scale-in-center {
+  0% {
+    -webkit-transform: scale(0);
+            transform: scale(0);
+    opacity: 1;
+  }
+  100% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    opacity: 1;
+  }
+}
+@keyframes scale-in-center {
+  0% {
+    -webkit-transform: scale(0);
+            transform: scale(0);
+    opacity: 1;
+  }
+  100% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    opacity: 1;
+  }
 }
