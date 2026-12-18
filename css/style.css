@@ -97,6 +97,7 @@ h1, h2, h3, p { margin: 0; }
     height: auto;
     object-fit: contain;
     margin-bottom: 12px;
+    /* transform: rotate(5deg); */
 }
 .lead { font-size: 1.1rem; line-height: 1.4; max-width: 30ch; }
 .start-actions { display: flex; flex-direction: column; gap: 12px; margin-top: 6px; }
@@ -388,4 +389,16 @@ h1, h2, h3, p { margin: 0; }
             transform: scale(1);
     opacity: 1;
   }
+}
+
+.start-logo-animation{animation:start-logo-animation .5s cubic-bezier(.25,.46,.45,.94) both}
+    @-webkit-keyframes start-logo-animation {
+        0% {
+            transform: rotate(10deg);
+            opacity: 0;
+        }
+        100% {
+            transform: rotate(0deg);
+            opacity: 1;
+    }
 }
