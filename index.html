@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>SIT eller Digi</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛟</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main id="phone" class="phone t-blue">
+
+        <!-- Startskærm -->
+        <section id="screen-start" class="screen active" aria-labelledby="start-title">
+            <div class="start">
+                <h1 id="start-title">SIT eller Digi?</h1>
+                <!-- <p class="start-year"></p> -->
+                <p class="lead">IT problemer kommer i mange afskygninger, så hvem skal jeg have hjælp af?</p>
+                <div class="start-actions">
+                    <button class="btn btn-primary" id="btn-start" type="button">Start rejsen</button>
+                    <button class="btn btn-ghost" id="btn-skip" type="button">Spring til slutskærmen</button>
+                </div>
+                <p class="hint">Tip: brug piletasterne &larr; &rarr; til at navigere.</p>
+            </div>
+        </section>
+
+        <!-- Historie -->
+        <section id="screen-story" class="screen" aria-label="IT Wrapped historie">
+            <div class="progress" id="progress" aria-hidden="true"></div>
+            <div class="slide-wrap" id="slide" aria-live="polite"></div>
+            <nav class="nav" aria-label="Navigation">
+                <button class="btn-round" id="btn-prev" type="button" aria-label="Forrige">&larr;</button>
+                <button class="btn btn-primary" id="btn-next" type="button">Næste</button>
+            </nav>
+        </section>
+
+        <!-- Slutskærm -->
+        <section id="screen-end" class="screen" aria-labelledby="end-title">
+            <div class="end" id="end"></div>
+        </section>
+
+    </main>
+    <script src="js/script.js"></script>
+</body>
+</html>
